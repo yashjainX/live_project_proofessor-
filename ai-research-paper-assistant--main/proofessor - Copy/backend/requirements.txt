@@ -1,7 +1,0 @@
-fastapi
-uvicorn
-python-multipart
-pdfplumber
-pydantic
-python-dotenv
-requests
